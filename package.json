@@ -1,0 +1,16 @@
+{
+  "name": "boss-job-agent",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "An unofficial, privacy-first AI agent template for evidence-based job matching.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node --check src/config.mjs && node --check src/boss-agent.mjs && node --check src/boss-cdp.mjs && node --check src/boss-ego-adapter.mjs && node --check src/boss-ego-collector.mjs && node --test test/*.test.mjs",
+    "collect": "node src/boss-ego-collector.mjs",
+    "agent": "node src/boss-agent.mjs"
+  },
+  "license": "MIT"
+}

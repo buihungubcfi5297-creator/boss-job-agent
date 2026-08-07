@@ -1,0 +1,17 @@
+{
+  "taskName": "boss-job-search",
+  "host": "https://www.zhipin.com",
+  "keywords": ["AI内容运营", "新媒体运营", "小红书运营"],
+  "platformFilters": {
+    "city": "101210100",
+    "salary": "0",
+    "scale": "303,304,305,306",
+    "stage": "803,804,805,806,807,808"
+  },
+  "displayFilters": {
+    "city": "杭州",
+    "salary": "最低 9K，不设上限",
+    "companyScale": "100 人以上",
+    "financingStage": "A 轮至上市或不需要融资"
+  }
+}

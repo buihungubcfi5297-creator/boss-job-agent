@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.env
+data/*.json
+data/*.log
+!data/.gitkeep
+config/job-search.json
+profiles/candidate-profile.md
